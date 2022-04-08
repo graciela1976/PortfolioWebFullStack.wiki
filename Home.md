@@ -1,2 +1,2 @@
 # Bienvenidos a mi Portfolio
-![portfolio](C:\Users\Lenovo\GREYS\exportacion\portfolio_graciela_romano.png)
+![portfolio](https://raw.githubusercontent.com/graciela1976/PortfolioWebFullStack/main/imagen/portfolio_graciela_romano.png)
